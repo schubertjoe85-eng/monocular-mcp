@@ -1,0 +1,10 @@
+{
+  "name": "monocular",
+  "version": "0.2.0",
+  "description": "Work in Monocular (Mac) from Claude Code: sketch a house plan, build the 3D model, place it on its real site, draw plans and elevations, and export the drawing set.",
+  "author": { "name": "Joe Schubert" },
+  "homepage": "https://schubertjoe85-eng.github.io/app-pages/monocular-support.html#ai-agent",
+  "repository": "https://github.com/schubertjoe85-eng/monocular-mcp",
+  "license": "MIT",
+  "keywords": ["architecture", "house design", "floor plan", "CAD", "drafting", "mcp"]
+}

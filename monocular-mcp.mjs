@@ -121,7 +121,7 @@ const rl = readline.createInterface({ input: process.stdin });
 rl.on("line", async line => {
   let m; try { m = JSON.parse(line); } catch { return; }
   const reply = result => write({ jsonrpc: "2.0", id: m.id, result }), fail = (code, message) => write({ jsonrpc: "2.0", id: m.id, error: { code, message } });
-  if (m.method === "initialize") return reply({ protocolVersion: (m.params && m.params.protocolVersion) || "2025-06-18", capabilities: { tools: {} }, serverInfo: { name: "monocular", version: "0.1.0" },
+  if (m.method === "initialize") return reply({ protocolVersion: (m.params && m.params.protocolVersion) || "2025-06-18", capabilities: { tools: {} }, serverInfo: { name: "monocular", version: "0.2.0" },
     instructions: "Drives Monocular Desktop on this Mac (sketch a plan, build the 3D model, place it on its site, draw plans and elevations, export the sheet set). Monocular must be open with Settings > Connect AI agent ticked. Start with monocular_status." });
   if (m.method === "ping") return reply({});
   if (m.method === "tools/list") return reply({ tools: TOOLS.map(({ run, ...t }) => t) });

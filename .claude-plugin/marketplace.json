@@ -1,0 +1,11 @@
+{
+  "name": "monocular",
+  "owner": { "name": "Joe Schubert" },
+  "plugins": [
+    {
+      "name": "monocular",
+      "source": "./",
+      "description": "Work in Monocular (Mac) from Claude Code: sketch, build, place on site, draw and export the drawing set."
+    }
+  ]
+}

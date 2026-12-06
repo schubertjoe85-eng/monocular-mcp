@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "monocular": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/monocular-mcp.mjs"]
+    }
+  }
+}
