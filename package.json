@@ -1,0 +1,10 @@
+{
+  "name": "monocular-mcp",
+  "version": "0.1.0",
+  "description": "MCP plug-in that lets Claude Code and other AI agents work in Monocular Desktop on your Mac",
+  "type": "module",
+  "bin": { "monocular-mcp": "monocular-mcp.mjs" },
+  "files": ["monocular-mcp.mjs"],
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
